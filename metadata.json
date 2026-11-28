@@ -1,0 +1,6 @@
+{
+  "name": "Pothik",
+  "description": "Pothik — Discover & book premier travel destinations, heritage sites, hills, waterfalls, haors, and beaches across all 8 divisions of Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
